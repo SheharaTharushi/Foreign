@@ -1,0 +1,19 @@
+@import './node_modules/bootstrap/scss/bootstrap.scss'; // <-------- Loads Bootstrap4
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+
+@import "mixins";  // <-------- Add Mixins into this file.
+@import "variables";  // <-------- Add variables into this file. Also add variables to overwrite Bootstrap variables here
+@import "common";  // <-------- Add common styles into this file.
+
+// Any additional imported files //
+@import "theme/home";
+@import "theme/customer_stories";
+
+
+
+
+
+
+
+

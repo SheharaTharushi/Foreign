@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Stories</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.css"
+      integrity="sha512-OTcub78R3msOCtY3Tc6FzeDJ8N9qvQn1Ph49ou13xgA9VsH9+LRxoFU6EqLhW4+PKRfU+/HReXmSZXHEkpYoOA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+      integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</head>
+<body>
+    
+    <div class="customer-page">
+        <div class="container icon_wrapper">
+            <a href="./index.html" class="home-icon">
+                <i class="fas fa-home"></i>
+            </a>
+        </div>
+        <div class="first_section">
+            <div class="container">
+                <div class="form-section">
+                    <div class="row">
+                        <div class="form-content col-8">
+                            <div class="form-header">
+                                <p>Go ahead share your story, there where, the why and what happened?
+                                This data will be shared to gather information on the type of
+                                discrimination happening and in what form</p>
+                            </div>
+                            <form class="report-form">
+                                <div class="form-group">
+                                    <label for="date">Date:</label>
+                                    <input type="date" id="date" name="date" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="location">Location:</label>
+                                    <input type="text" id="location" name="location">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="description">Description:</label>
+                                    <input type="text" id="description" name="description">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="upload">Upload: Image/Video:</label>
+                                    <input 
+                                        type="file" 
+                                        id="upload" 
+                                        name="upload"
+                                        accept="image/*, vedio/*"
+                                        multiple
+                                        required>
+                                </div>
+                                
+                                <button type="submit" class="submit-btn">Submit</button>
+                                
+                                <p class="disclaimer">(By clicking submit you are agree to share this information publicly at the discretion of the administration)</p>
+                            </form>
+                        </div>
+                        <div class="illustration col-4">
+                            <div class="image-card">
+                                <img src="./src/assets/images/customer_img.png" alt="Customer Story Image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="stories-section">
+            <div class="container">
+                <h3>Stories shared by fellow Sri Lankans</h3>
+                
+                <div class="stories-container">
+                    <div class="story">
+                        <div class="profile-pic">
+                            <img src="./src/assets/images/profile2.png" alt="Profile Picture">
+                        </div>
+                        <div class="story-content">
+                            <p class="story-text">Lorem Ipsum text holder places a dummy</p>
+                            <p class="story-text">Lorem Ipsum dummy holder</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story">
+                        <div class="profile-pic">
+                            <img src="./src/assets/images/profile1.png" alt="Profile Picture">
+                        </div>
+                        <div class="story-content">
+                            <p class="story-text">Lorem Ipsum text holder places a dummy</p>
+                            <p class="story-text">Lorem Ipsum dummy holder</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story">
+                        <div class="profile-pic">
+                            <img src="./src/assets/images/profile2.png" alt="Profile Picture">
+                        </div>
+                        <div class="story-content">
+                            <p class="story-text">Lorem Ipsum text holder places a dummy</p>
+                            <p class="story-text">Lorem Ipsum dummy holder</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Additional stories can be added here -->
+                    <div class="story">
+                        <div class="profile-pic">
+                            <img src="./src/assets/images/profile1.png" alt="Profile Picture">
+                        </div>
+                        <div class="story-content">
+                            <p class="story-text">Lorem Ipsum text holder places a dummy</p>
+                            <p class="story-text">Lorem Ipsum dummy holder</p>
+                        </div>
+                    </div>
+                    
+                    <div class="story">
+                        <div class="profile-pic">
+                            <img src="./src/assets/images/profile2.png" alt="Profile Picture">
+                        </div>
+                        <div class="story-content">
+                            <p class="story-text">Lorem Ipsum text holder places a dummy</p>
+                            <p class="story-text">Lorem Ipsum dummy holder</p>
+                        </div>
+                    </div>
+                </div>
+
+                <hr>
+
+            </div>
+        </div>
+
+        <div class="footer">
+        </div>
+    </div>
+</body>
+</html>

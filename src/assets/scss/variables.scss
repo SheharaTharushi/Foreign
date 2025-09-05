@@ -1,0 +1,194 @@
+// $fa-font-path: "../fonts/font-awesome-pro" !default;
+
+/* Slick Slider Variables ---------------------------------------------------------------------- */
+
+
+/* Bootstrap Variables ---------------------------------------------------------------------- */
+
+$primary-color: #e47d34;
+$secondary-color: red;
+$background-color: white;
+$text-color: #000000;
+$font-primary: 'Bricolage Grotesque', sans-serif;
+$font-secondary: 'Libre Baskerville', sans-serif;
+
+$font-size-base: 1rem;
+$headings-font-weight: 600;
+
+$h1-font-size: 8.438rem;
+$h2-font-size: 2.25rem;
+$h3-font-size: 2.25rem;
+$h4-font-size: 1.625rem;
+$h5-font-size: 1.2rem;
+$h6-font-size: 1.125rem;
+
+// Theme Colors
+$link-color: #00000056;
+
+$body-bg: #fff;
+
+$primary: #003395;
+$secondary:#FFB700; 
+$success: #13B128;
+$danger: #F14336;
+$info:#1976D2;
+$dark: #1a1a1a;
+$gray-900: #0000009C;
+$gray-500: #f1f0f5;
+
+$border: #9e9e9e;
+$meta: #F8FAF8;
+
+$grid-gutter-width: 1.5rem;
+$spacer: 1rem;
+$gutters: (
+	0: 0,
+	1: $spacer * .25,
+	2: $spacer * .5,
+	3: $spacer,
+	4: $spacer * 1.5,
+	5: $spacer * 2,
+	6: $spacer * 3,
+);
+
+$spacer: 1rem;
+$spacers: (
+  0: 0,
+  1: $spacer * .25,
+  2: $spacer * .5,
+  3: $spacer * 1.75,
+  4: $spacer * 2.75,
+  5: $spacer * 3.75,
+  6: $spacer * 1.875,
+  7: $spacer,
+);
+
+$navbar-light-color: #555;
+$navbar-light-hover-color: $primary;
+
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+
+// Input
+$input-padding-y: $input-btn-padding-y;
+$input-padding-x: $input-btn-padding-x;
+$input-border-radius: $border-radius;
+$input-border-radius-sm: $border-radius-sm;
+$input-border-radius-lg: $border-radius-lg;
+
+$input-padding-y-lg: $input-btn-padding-y-lg;
+$input-padding-x-lg: $input-btn-padding-x-lg;
+$input-font-size-lg: $input-btn-font-size-lg;
+$input-border-color: #4040405a;
+$input-box-shadow: none;
+$input-focus-border-color: #40404080;
+$input-focus-box-shadow:  none;
+$form-select-indicator: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='36' height='36'%3E%3Cpath fill='none' d='M0 0h24v24H0z'/%3E%3Cpath d='M12 13.172l4.95-4.95 1.414 1.414L12 16 5.636 9.636 7.05 8.222z'/%3E%3C/svg%3E");
+$form-check-input-border-radius: .15em;
+
+$input-color: #1A1A1A;
+
+// Select
+$form-select-padding-y: $input-padding-y;
+$form-select-padding-x: $input-padding-x;
+
+$form-select-padding-y-lg: $input-padding-y-lg;
+$form-select-padding-x-lg: $input-padding-x-lg;
+$form-select-font-size-lg: $input-font-size-lg;
+
+$form-select-border-radius: $input-border-radius;
+$form-select-border-radius-sm: $input-border-radius-sm;
+$form-select-border-radius-lg: $input-border-radius-lg;
+
+$form-select-indicator-padding: $form-select-padding-x * 2;
+$form-select-bg-position: right ($form-select-padding-x - 0.5rem) center;
+$form-select-bg-size: 20px 20px;
+$form-select-indicator-color: $primary;
+
+//input fields
+$form-control-width:100%;
+$form-control-padding-y:10px;
+$form-control-padding-x:10px;
+$form-control-border:1px solid #0000004F;
+
+
+// Button
+$btn-font-size: 1.125rem;
+$btn-font-weight: 400;
+$btn-padding-y: 0.625rem;
+$btn-padding-x: 2.55rem;
+$btn-border-radius: $border-radius;
+$btn-border-radius-sm: $border-radius-sm;
+$btn-border-radius-lg: $border-radius-lg;
+$btn-hover-bg-shade-amount: 100%;
+$btn-hover-bg-tint-amount: 100%;
+$btn-hover-color : #404040;
+
+//Font Weight
+$font-weight-bolder: 900;
+
+
+//Offcanvace
+$offcanvas-padding-y: 3.6rem;
+$offcanvas-padding-x: 3.6rem;
+
+//Shadow
+$box-shadow-sm: 0 .135rem 0.35rem rgba(#000, .25);
+
+//Model
+$modal-backdrop-opacity: .6;
+
+
+//End Bootstrap Variables
+
+
+//Colors
+$color-1: #FFFFFF;
+$color-2: #FFB700;
+$color-3: #87c0cd;
+$color-4:#113f67;
+$color-5: #383838;
+$color-6: #383838;
+
+$color-base: darken(#4e4e4e, 15%);
+
+$card-height: 1.6em;
+
+//Font Sizes
+$f-size-h1: 8.438rem;
+$f-size-h2: 2.375rem;
+$f-size-h3: 2.25rem;
+$f-size-h4: 1.625rem;
+$f-size-h5: 1.2rem;
+$f-size-h6: 1.125rem;
+
+//Spacing
+$sectionPadding: 60px;
+$MobileSectionPadding: 30px;
+
+
+// Font-Family EN
+$font-family-regular-en: "AvenirNextLTPro-Regular", sans-serif;
+$font-family-bold-en: "AvenirNextLTPro-Bold", sans-serif;
+
+// Font-Family KR
+$font-family-regular-kr: "NotoSansKR-Regular-Alphabetic", sans-serif;
+$font-family-bold-kr: "NotoSansKR-Bold-Alphabetic", sans-serif;
+
+// Font-Family JP
+$font-family-regular-jp: "NotoSansJP-Regular-Alphabetic", sans-serif;
+$font-family-bold-jp: "NotoSansJP-Bold-Alphabetic", sans-serif;
+
+// Font-Family TH
+$font-family-regular-th: "Kanit-Regular", sans-serif;
+$font-family-bold-th: "Kanit-Bold", sans-serif;
+
+// Font-Family CN
+$font-family-regular-cn: "NotoSansSC-Regular", sans-serif;
+$font-family-bold-cn: "NotoSansSC-Bold", sans-serif;
+
+// Font-Family VN
+$font-family-regular-vn: "Noto-Sans-Medium", sans-serif;
+$font-family-bold-vn: "Noto-Sans-Bold", sans-serif;
+  
